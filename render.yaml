@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ai-cover-studio-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /healthz
+    envVars:
+      - key: ENVIRONMENT
+        value: production
